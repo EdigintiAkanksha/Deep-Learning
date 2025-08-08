@@ -1,0 +1,10 @@
+ # Essential libraries for deep learning projects
+ numpy
+ pandas
+ matplotlib
+ scikit-learn
+ tensorflow
+ keras
+ opencv-python
+ seaborn
+ jupyter
